@@ -1,0 +1,6 @@
+@InfinityOfficialNetwork.Services.I4_HostAddress = http://localhost:5211
+
+GET {{InfinityOfficialNetwork.Services.I4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

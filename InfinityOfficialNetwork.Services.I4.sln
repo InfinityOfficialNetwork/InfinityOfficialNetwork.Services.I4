@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfinityOfficialNetwork.Services.I4", "InfinityOfficialNetwork.Services.I4\InfinityOfficialNetwork.Services.I4.csproj", "{D851AF9B-3721-424E-A995-05999F21FCCF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D851AF9B-3721-424E-A995-05999F21FCCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D851AF9B-3721-424E-A995-05999F21FCCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D851AF9B-3721-424E-A995-05999F21FCCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D851AF9B-3721-424E-A995-05999F21FCCF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {71FC06CB-8625-4198-9FF6-0D8DA1CD7672}
+	EndGlobalSection
+EndGlobal
